@@ -1,1 +1,1 @@
-[](https://github.com/pbillerot/ubuntu-mini/master/images/bureau.png)
+![](images/bureau.png)

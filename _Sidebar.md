@@ -1,2 +1,2 @@
 - [Home]()
-- [Ecrans](Ecrans)
+- [Le bureau](Le-bureau-après-installation)
