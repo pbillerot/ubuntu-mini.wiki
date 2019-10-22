@@ -1,2 +1,2 @@
-[Home](/)
-[Écranq](/ecrans)
+- [Home](/)
+- [Écran](/ecrans)
