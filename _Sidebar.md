@@ -1,1 +1,2 @@
-Sidebar
+[Home](/)
+[Écranq](/ecrans)
