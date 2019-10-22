@@ -1,2 +1,0 @@
-- [Home]()
-- [Le bureau](Le-bureau-après-installation)
